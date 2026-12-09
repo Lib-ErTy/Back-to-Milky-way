@@ -1,0 +1,13 @@
+{
+  "machine.sky_core.void_ore_transformer": "Void Ore Transformer",
+  "item.mmcr.void_ore_transformer_controller": "Void Ore Transformer Controller",
+  "block.mmcr.void_ore_transformer_controller": "Void Ore Transformer Controller",
+
+  "machine.sky_core.crystal_power_generator": "Crystal Power Generator",
+  "item.mmcr.crystal_power_generator_controller": "Crystal Power Generator Controller",
+  "block.mmcr.crystal_power_generator_controller": "Crystal Power Generator Controller",
+
+  "machine.sky_core.integrated_workstation": "Mechanical Integration Workstation",
+  "item.mmcr.integrated_workstation_controller": "Mechanical Integration Workstation Controller",
+  "block.mmcr.integrated_workstation_controller": "Mechanical Integration Workstation Controller"
+}

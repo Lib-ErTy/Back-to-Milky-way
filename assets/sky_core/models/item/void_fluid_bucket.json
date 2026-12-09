@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "sky_core:item/void_fluid_bucket"
+  }
+}

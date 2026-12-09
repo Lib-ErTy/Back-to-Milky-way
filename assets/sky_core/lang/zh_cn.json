@@ -1,0 +1,117 @@
+{
+  "machine.sky_core.void_ore_transformer": "虚空矿物转化机",
+  "item.mmcr.void_ore_transformer_controller": "虚空矿物转化机 控制器",
+  "block.mmcr.void_ore_transformer_controller": "虚空矿物转化机 控制器",
+
+  "machine.sky_core.crystal_power_generator": "晶能发电机",
+  "item.mmcr.crystal_power_generator_controller": "晶能发电机 控制器",
+  "block.mmcr.crystal_power_generator_controller": "晶能发电机 控制器",
+
+  "machine.sky_core.integrated_workstation": "机械集成工作站",
+  "item.mmcr.integrated_workstation_controller": "机械集成工作站 控制器",
+  "block.mmcr.integrated_workstation_controller": "机械集成工作站 控制器",
+
+  "machine.sky_core.basic_world_calculator": "基础 世界模拟器",
+  "item.mmcr.basic_world_calculator_controller": "基础 世界模拟器 控制器",
+  "block.mmcr.basic_world_calculator_controller": "基础 世界模拟器 控制器",
+
+  "machine.sky_core.circuit_assembly_machine": "电路组装机",
+  "item.mmcr.circuit_assembly_machine_controller": "电路组装机 控制器",
+  "block.mmcr.circuit_assembly_machine_controller": "电路组装机 控制器",
+
+  "machine.sky_core.circuit_assembly_machine_overloaded": "电路组装机（超载）",
+  "item.mmcr.circuit_assembly_machine_overloaded_controller": "电路组装机（超载） 控制器",
+  "block.mmcr.circuit_assembly_machine_overloaded_controller": "电路组装机（超载） 控制器",
+
+  "machine.sky_core.neutron_compressor": "中子素压缩机",
+  "item.mmcr.neutron_compressor_controller": "中子素压缩机 控制器",
+  "block.mmcr.neutron_compressor_controller": "中子素压缩机 控制器",
+
+  "machine.sky_core.super_dimension_forging_furnace": "超维度锻炉",
+  "item.mmcr.super_dimension_forging_furnace_controller": "超维度锻炉 控制器",
+  "block.mmcr.super_dimension_forging_furnace_controller": "超维度锻炉 控制器",
+
+  "machine.sky_core.singularity_expander": "奇点展开机",
+  "item.mmcr.singularity_expander_controller": "奇点展开机 控制器",
+  "block.mmcr.singularity_expander_controller": "奇点展开机 控制器",
+
+  "machine.sky_core.advanced_world_calculator_overworld": "高级 世界模拟器（主世界）",
+  "item.mmcr.advanced_world_calculator_overworld_controller": "高级 世界模拟器（主世界） 控制器",
+  "block.mmcr.advanced_world_calculator_overworld_controller": "高级 世界模拟器（主世界） 控制器",
+
+  "machine.sky_core.advanced_world_calculator_nether": "高级 世界模拟器（下界）",
+  "item.mmcr.advanced_world_calculator_nether_controller": "高级 世界模拟器（下界） 控制器",
+  "block.mmcr.advanced_world_calculator_nether_controller": "高级 世界模拟器（下界） 控制器",
+
+  "machine.sky_core.advanced_world_calculator_end": "高级 世界模拟器（末地）",
+  "item.mmcr.advanced_world_calculator_end_controller": "高级 世界模拟器（末地） 控制器",
+  "block.mmcr.advanced_world_calculator_end_controller": "高级 世界模拟器（末地） 控制器",
+
+  "machine.sky_core.advanced_world_calculator_other": "高级 世界模拟器（异界）",
+  "item.mmcr.advanced_world_calculator_other_controller": "高级 世界模拟器（异界） 控制器",
+  "block.mmcr.advanced_world_calculator_other_controller": "高级 世界模拟器（异界） 控制器",
+
+  "machine.sky_core.virtual_matter_generator_tier_1": "虚拟物质生成器 T1",
+  "item.mmcr.virtual_matter_generator_tier_1_controller": "虚拟物质生成器 T1 控制器",
+  "block.mmcr.virtual_matter_generator_tier_1_controller": "虚拟物质生成器 T1 控制器",
+
+  "machine.sky_core.virtual_matter_generator_tier_1_overloaded": "虚拟物质生成器 T1（超载）",
+  "item.mmcr.virtual_matter_generator_tier_1_overloaded_controller": "虚拟物质生成器 T1（超载） 控制器",
+  "block.mmcr.virtual_matter_generator_tier_1_overloaded_controller": "虚拟物质生成器 T1（超载） 控制器",
+
+  "machine.sky_core.virtual_matter_generator_tier_2": "虚拟物质生成器 T2",
+  "item.mmcr.virtual_matter_generator_tier_2_controller": "虚拟物质生成器 T2 控制器",
+  "block.mmcr.virtual_matter_generator_tier_2_controller": "虚拟物质生成器 T2 控制器",
+
+  "machine.sky_core.virtual_matter_generator_tier_2_overloaded": "虚拟物质生成器 T2（超载）",
+  "item.mmcr.virtual_matter_generator_tier_2_overloaded_controller": "虚拟物质生成器 T2（超载） 控制器",
+  "block.mmcr.virtual_matter_generator_tier_2_overloaded_controller": "虚拟物质生成器 T2（超载） 控制器",
+
+  "machine.sky_core.virtual_matter_generator_tier_3": "虚拟物质生成器 T3",
+  "item.mmcr.virtual_matter_generator_tier_3_controller": "虚拟物质生成器 T3 控制器",
+  "block.mmcr.virtual_matter_generator_tier_3_controller": "虚拟物质生成器 T3 控制器",
+
+  "machine.sky_core.virtual_matter_generator_tier_3_overloaded": "虚拟物质生成器 T3（超载）",
+  "item.mmcr.virtual_matter_generator_tier_3_overloaded_controller": "虚拟物质生成器 T3（超载） 控制器",
+  "block.mmcr.virtual_matter_generator_tier_3_overloaded_controller": "虚拟物质生成器 T3（超载） 控制器",
+
+  "machine.sky_core.virtual_matter_generator_tier_4": "虚拟物质生成器 T4",
+  "item.mmcr.virtual_matter_generator_tier_4_controller": "虚拟物质生成器 T4 控制器",
+  "block.mmcr.virtual_matter_generator_tier_4_controller": "虚拟物质生成器 T4 控制器",
+
+  "machine.sky_core.virtual_matter_generator_tier_4_overloaded": "虚拟物质生成器 T4（超载）",
+  "item.mmcr.virtual_matter_generator_tier_4_overloaded_controller": "虚拟物质生成器 T4（超载） 控制器",
+  "block.mmcr.virtual_matter_generator_tier_4_overloaded_controller": "虚拟物质生成器 T4（超载） 控制器",
+
+  "machine.sky_core.virtual_matter_generator_tier_5": "虚拟物质生成器 T5",
+  "item.mmcr.virtual_matter_generator_tier_5_controller": "虚拟物质生成器 T5 控制器",
+  "block.mmcr.virtual_matter_generator_tier_5_controller": "虚拟物质生成器 T5 控制器",
+
+  "machine.sky_core.virtual_matter_generator_tier_5_overloaded": "虚拟物质生成器 T5（超载）",
+  "item.mmcr.virtual_matter_generator_tier_5_overloaded_controller": "虚拟物质生成器 T5（超载） 控制器",
+  "block.mmcr.virtual_matter_generator_tier_5_overloaded_controller": "虚拟物质生成器 T5（超载） 控制器",
+
+  "machine.sky_core.virtual_matter_generator_tier_6": "虚拟物质生成器 T6",
+  "item.mmcr.virtual_matter_generator_tier_6_controller": "虚拟物质生成器 T6 控制器",
+  "block.mmcr.virtual_matter_generator_tier_6_controller": "虚拟物质生成器 T6 控制器",
+
+  "machine.sky_core.virtual_matter_generator_tier_6_overloaded": "虚拟物质生成器 T6（超载）",
+  "item.mmcr.virtual_matter_generator_tier_6_overloaded_controller": "虚拟物质生成器 T6（超载） 控制器",
+  "block.mmcr.virtual_matter_generator_tier_6_overloaded_controller": "虚拟物质生成器 T6（超载） 控制器",
+
+  "machine.sky_core.virtual_matter_generator_tier_7": "虚拟物质生成器 T7",
+  "item.mmcr.virtual_matter_generator_tier_7_controller": "虚拟物质生成器 T7 控制器",
+  "block.mmcr.virtual_matter_generator_tier_7_controller": "虚拟物质生成器 T7 控制器",
+
+  "machine.sky_core.virtual_matter_generator_tier_7_overloaded": "虚拟物质生成器 T7（超载）",
+  "item.mmcr.virtual_matter_generator_tier_7_overloaded_controller": "虚拟物质生成器 T7（超载） 控制器",
+  "block.mmcr.virtual_matter_generator_tier_7_overloaded_controller": "虚拟物质生成器 T7（超载） 控制器",
+
+  "machine.sky_core.virtual_matter_generator_tier_8": "虚拟物质生成器 T8",
+  "item.mmcr.virtual_matter_generator_tier_8_controller": "虚拟物质生成器 T8 控制器",
+  "block.mmcr.virtual_matter_generator_tier_8_controller": "虚拟物质生成器 T8 控制器",
+
+  "machine.sky_core.virtual_matter_generator_tier_8_overloaded": "虚拟物质生成器 T8（超载）",
+  "item.mmcr.virtual_matter_generator_tier_8_overloaded_controller": "虚拟物质生成器 T8（超载） 控制器",
+  "block.mmcr.virtual_matter_generator_tier_8_overloaded_controller": "虚拟物质生成器 T8（超载） 控制器"
+}
