@@ -1,4 +1,5 @@
 //贴图来自AE2水晶科技
+//Texture are from AE2 Crystal Science
 StartupEvents.registry('block', event => {
     event.create('ae2cs:charged_certus_quartz_block')
         .displayName('充能赛特斯石英块')
